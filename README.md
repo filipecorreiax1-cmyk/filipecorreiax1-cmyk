@@ -38,18 +38,13 @@ Meu objetivo é evoluir profissionalmente, colaborar em projetos e aprender cont
 
 ### Plataforma de Saúde
 
-Plataforma em desenvolvimento com o objetivo de facilitar o acesso da população aos serviços de saúde, permitindo organizar serviços como consultas e vacinação.
+Projeto em desenvolvimento voltado à modernização do atendimento em postos de saúde, buscando facilitar o acesso da população a serviços como consultas e vacinação, além de contribuir para a organização dos atendimentos.
 
-**Tecnologias utilizadas:**
-- JavaScript
-- Node.js
-- Express
-- PostgreSQL
-- Prisma
+**Tecnologias:** JavaScript · Node.js · Express · PostgreSQL · Prisma
 
 **Status:** Em desenvolvimento.
 
-[Ver repositório](https://github.com/filipecorreiax1-cmyk/plataforma-de-saude)
+[ Acessar repositório → ](https://github.com/filipecorreiax1-cmyk/plataforma-de-saude)
 
 
 
