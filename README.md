@@ -9,24 +9,24 @@ Atualmente, estou desenvolvendo meus conhecimentos em JavaScript, HTML e CSS, al
 Meu objetivo é evoluir profissionalmente, colaborar em projetos e aprender continuamente, sempre buscando aplicar boas práticas de desenvolvimento.
 
 
-## 🛠️ Tecnologias e ferramentas
+## Tecnologias e ferramentas
 
-### 💻 Desenvolvimento
+###  Desenvolvimento
 <p align="left">
   <img src="https://skillicons.dev/icons?i=html,css,js" />
 </p>
 
-### ⚙️ Backend e banco de dados
+###  Backend e banco de dados
 <p align="left">
   <img src="https://skillicons.dev/icons?i=nodejs,express,postgres,prisma" />
 </p>
 
-### 🚀 Versionamento e publicação
+###  Versionamento e publicação
 <p align="left">
   <img src="https://skillicons.dev/icons?i=git,github,vercel" />
 </p>
 
-### 🎨 Planejamento e design
+###  Planejamento e design
 <p align="left">
   <img src="https://skillicons.dev/icons?i=notion,figma" />
   <br>
