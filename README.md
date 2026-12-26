@@ -16,10 +16,11 @@ Meu objetivo é evoluir profissionalmente, colaborar em projetos e aprender cont
   <img src="https://skillicons.dev/icons?i=html,css,js" />
 </p>
 
-###  Backend e banco de dados
+### Backend e banco de dados
 <p align="left">
   <img src="https://skillicons.dev/icons?i=nodejs,express,postgres,prisma" />
 </p>
+<p>Neon — banco de dados na nuvem.</p>
 
 ###  Versionamento e publicação
 <p align="left">
@@ -32,20 +33,6 @@ Meu objetivo é evoluir profissionalmente, colaborar em projetos e aprender cont
   <br>
   <sub>Notion e Figma em aprendizado.</sub>
 </p>
-
-
-### Banco de dados
-- PostgreSQL
-- Neon
-
-### Versionamento e publicação
-- Git
-- GitHub
-- Vercel
-
-### Planejamento e design
-- Notion (em aprendizado)
-- Figma (em aprendizado)
 
 ## Projetos em destaque
 
