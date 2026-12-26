@@ -27,3 +27,24 @@ Meu objetivo é evoluir profissionalmente, colaborar em projetos e aprender cont
 ### Planejamento e design
 - Notion (em aprendizado)
 - Figma (em aprendizado)
+
+## Projetos em destaque
+
+### Plataforma de Saúde
+
+Plataforma em desenvolvimento com o objetivo de facilitar o acesso da população aos serviços de saúde, permitindo organizar serviços como consultas e vacinação.
+
+**Tecnologias utilizadas:**
+- JavaScript
+- Node.js
+- Express
+- PostgreSQL
+- Prisma
+
+**Status:** Em desenvolvimento.
+
+[Ver repositório](https://github.com/filipecorreiax1-cmyk/plataforma-de-saude)
+
+
+
+
