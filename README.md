@@ -37,6 +37,7 @@ Meu objetivo é evoluir profissionalmente, colaborar em projetos e aprender cont
 ## Projetos em destaque
 
 ### Plataforma de Saúde
+![Portal do Cidadão](assets/portal-cidadao.webp.png)
 
 Projeto em desenvolvimento voltado à modernização do atendimento em postos de saúde, buscando facilitar o acesso da população a serviços como consultas e vacinação, além de contribuir para a organização dos atendimentos.
 
